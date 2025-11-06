@@ -15,11 +15,6 @@ This repository contains a Jupyter Notebook (`ML_Hackathon.ipynb`) that implemen
 - Notable classes: `EnhancedHangmanHMM, EnhancedHMMManager, HangmanEnvironment, AdvancedQLearningAgent`
 - Data operations / file reads detected (snippets):
   - `with open(corpus_file, 'r') as f:`
-  - `with open(corpus_file, 'r') as f:`
-  - `with open(corpus_file, 'r') as f:`
-  - `with open(corpus_file, 'r') as f:`
-  - `with open(corpus_file, 'r') as f:`
-  - `with open(corpus_file, 'r') as f:`
 
 ## Reproducing the analysis (quick start)
 
@@ -42,7 +37,7 @@ jupyter lab
 
 2. Run cells sequentially. If a cell depends on large data, make sure the required dataset files are in the same folder or update the paths used in the notebook.
 
-## Suggested `requirements.txt`
+## `requirements.txt`
 
 
 ```
